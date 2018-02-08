@@ -1,3 +1,3 @@
-Welcome to the FarUE3_x64 wiki!
+Welcome to the FarUE3 wiki!
 
 This wiki included some user friendly information.
