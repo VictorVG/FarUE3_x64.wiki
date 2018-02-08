@@ -1,4 +1,4 @@
-## Addon for Far user menu (F2) for use Git
+## Simple add-on in to Far user menu (F2) for use Git:
 
 Russian:
 ```
