@@ -6,19 +6,28 @@ N:   Add file to index
      git add !.!
 S:   Add files to index
      git add !&
---:
+--:  
 F:   Add file to commit
      git add !.! -u
 L:   Add files to commit
      git add !& -u
 C:   Create commit
      git commit -m "!?Commet?!"
+Z:   Undo last commit
+     git commit --amend
+U:   Git undo to commit
+     git reset --hard !?Commit?!
+--:  
 T:   Create tag
      git tag -a "!?Name?!" -m "!?Comment?!"
 D:   Delete tag
      git tag -d !?Tag?!
      git push origin master --tag
---:
+--:  
+A:   Git check status
+     Git status
+H:   Repair HEAD detached
+     git checkout HEAD@{1}
 P:   Upload commit
      git push origin master
 R:   Create release
