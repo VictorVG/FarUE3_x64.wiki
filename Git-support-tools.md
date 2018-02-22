@@ -1,4 +1,4 @@
-I add partial Git support: add Git sub-menu in to main UserMenu:
+I add partial Git support in to Git menu as sub-menu on to main UserMenu:
 ```
 G:   Git
 {
@@ -12,29 +12,35 @@ F:   Add file to commit
 L:   Add files to commit
      git add !& -u
 C:   Create commit
-     git commit -m "!?Commet?!"
+     git commit -m "!?$Comment$Comment?!"
 Z:   Undo last commit
      git commit --amend
 U:   Git undo to commit
-     git reset --hard !?Commit?!
+     git reset --hard !?$Commit$Commit?!
 --:  
 T:   Create tag
-     git tag -a "!?Name?!" -m "!?Comment?!"
+     git tag -a "!?$Name$Name?!" -m "!?$Comment$Comment?!"
 D:   Delete tag
-     git tag -d !?Tag?!
-     git push origin master --tag
+     git tag -d !?$Tag$Tag?!
+     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
 --:  
 A:   Git check status
      Git status
 H:   Repair HEAD detached
      git checkout HEAD@{1}
 P:   Upload commit
-     git push origin master
-R:   Create release
-     git push origin master --tag
+     git push !?$remout$Remout branch?origin! !?$local$Local branch?master!
+I:   Upload ready release
+     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
+M:   Create and upload release
+     git add !& -u
+     git commit -m "!?$Comment$Commet?!"
+     git tag -a "!?$Name$Name?!" -m "!?$Comment$Comment?!"
+     git push !?$remout$Remout branch?origin! !?$local$Local branch?master!
+     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
 }
 ```
-and GitShell plug-in by MaxRusov (big thanks on this plug-in!) see examples:
+(is current code) and GitShell plug-in by MaxRusov (big thanks on this plug-in!) see examples:
 
 ![GitShell examples](https://user-images.githubusercontent.com/906886/36373892-962c1680-157a-11e8-8ae3-1473e4932462.png)
 
