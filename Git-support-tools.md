@@ -6,7 +6,7 @@ N:   Add file to index
      git add !.!
 S:   Add files to index
      git add !&
---:  
+--:
 F:   Add file to commit
      git add !.! -u
 L:   Add files to commit
@@ -17,27 +17,29 @@ Z:   Undo last commit
      git commit --amend
 U:   Git undo to commit
      git reset --hard !?$Commit$Commit?!
---:  
+--:
 T:   Create tag
-     git tag -a "!?$Name$Name?!" -m "!?$Comment$Comment?!"
+     git tag -a "!?$Name$Tag name?!" -m "!?$Comment$Comment?!"
+V:   View local tag list
+     edit: < git tag -l
 D:   Delete tag
-     git tag -d !?$Tag$Tag?!
-     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
---:  
+     git tag -d !?$Name$Tag name?!
+     git push !?$remout$Remote branch?origin! !?$local$Local branch?master! --tag
+--:
 A:   Git check status
      Git status
 H:   Repair HEAD detached
      git checkout HEAD@{1}
 P:   Upload commit
-     git push !?$remout$Remout branch?origin! !?$local$Local branch?master!
+     git push !?$remout$Remote branch?origin! !?$local$Local branch?master!
 I:   Upload ready release
-     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
+     git push !?$remout$Remote branch?origin! !?$local$Local branch?master! --tag
 M:   Create and upload release
      git add !& -u
-     git commit -m "!?$Comment$Commet?!"
+     git commit -m "!?$Comment$Comment?!"
      git tag -a "!?$Name$Name?!" -m "!?$Comment$Comment?!"
-     git push !?$remout$Remout branch?origin! !?$local$Local branch?master!
-     git push !?$remout$Remout branch?origin! !?$local$Local branch?master! --tag
+     git push !?$remout$Remote branch?origin! !?$local$Local branch?master!
+     git push !?$remout$Remote branch?origin! !?$local$Local branch?master! --tag
 }
 ```
 (is current code) and GitShell plug-in by MaxRusov (big thanks on this plug-in!) see examples:
