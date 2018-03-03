@@ -15,7 +15,10 @@ E:   Delete files or dir
 C:   Commit
      git:commit
 U:   Undo to commit
-     git reset --hard HEAD !?$Commit$Commit?!
+     git reset --hard HEAD !$hash$?Commit hash? !
+Y:   Undo repository to commit
+     git reset --hard HEAD !$hash$?Commit hash? !
+     git push origin HEAD -f
 Z:   Undo last commit
      git commit --amend
 --:
@@ -69,4 +72,24 @@ W:   Release master
 ![GitShell examples](https://github.com/VictorVG/FarUE3_x64/blob/wiki/img/GitShell.png)
 
 Plug-in GitShell required plug-in Visual Compare v1.18 or never and use for browse Git repository. All git command whats don't include in to menu mast running on Far command prompt for prevent any errors.
+
+Also for Git support I write as example little macros _GitGs v1.0 for Far 3.0 b4400+_ used hotkey _AltShiftG_
+```
+-- v1.0, Initial release
+-- VictorVG @ Viksoft.Ru, 02.03.2018 21:53:58 +0300
+
+Macro{
+  id="13B9E07D-B81D-458F-800E-C5E7DFCA0637";
+  area="Shell";
+  key="AltShiftG";
+  description="Cleanup unnecessary files and optimize the local repository";
+  flags="EnableOutput NoSendKeysToPlugins";
+  priority=50;
+  action=function() Far.DisableHistory(-1) mf.print("git gc") Keys("Enter") end;
+}
+```
+
+
+
+
 
