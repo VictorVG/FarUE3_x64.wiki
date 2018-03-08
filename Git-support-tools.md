@@ -15,7 +15,7 @@ E:   Delete files or dir
 C:   Commit
      git:commit
 U:   Undo to commit
-     git reset --hard HEAD !$hash$?Commit hash? !
+     git reset --hard !$hash$?Commit hash? !
 Y:   Undo repository to commit
      git reset --hard HEAD !$hash$?Commit hash? !
      git push origin HEAD -f
