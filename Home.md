@@ -4,5 +4,6 @@ _This wiki included some user friendly information for x86 and amd64 FarUE3 proj
 
 ### Table of content
 
-[**Git support tools**](https://github.com/VictorVG/FarUE3_x64/wiki/1)
+* [**Git support tools**](https://github.com/VictorVG/FarUE3_x64/wiki/1)
+* [**Numbering versions of the installation package**](https://github.com/VictorVG/FarUE3_x64/wiki/2)
 
