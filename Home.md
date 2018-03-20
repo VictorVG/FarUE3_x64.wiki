@@ -1,6 +1,6 @@
 ## Welcome to the FarUE3 WiKi!
 
-_This wiki included some user friendly information for x86 and amd64 FarUE3 projects._
+_This wiki included some user friendly information for x86 and AMD64 FarUE3 projects._
 
 ### Table of content
 
